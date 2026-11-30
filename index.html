@@ -3,173 +3,152 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Andy McGuire</title>
+  <title>Andy McGuire — Individual Mentoring &amp; Mindful Living</title>
+  <meta name="description" content="Individual mentoring, guided recordings, and mindful living resources with Andy McGuire in Larkspur, California.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --card: rgba(22, 30, 49, 0.75);
-      --border: rgba(255, 255, 255, 0.08);
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --cyan: #38bdf8;
-      --amber: #f59e0b;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      background-image: 
-        radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.1) 0px, transparent 50%),
-        radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.08) 0px, transparent 50%);
-      color: var(--text);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .container {
-      max-width: 580px;
-      width: 100%;
-    }
-    .profile-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 32px 28px;
-      backdrop-filter: blur(16px);
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
-      text-align: center;
-      margin-bottom: 20px;
-    }
-    .avatar-icon {
-      width: 72px;
-      height: 72px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #0284c7, #6366f1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 36px;
-      margin: 0 auto 18px;
-      box-shadow: 0 8px 24px rgba(2, 132, 199, 0.35);
-    }
-    h1 {
-      font-size: 1.85rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
-    }
-    .subtitle {
-      font-size: 0.95rem;
-      color: var(--cyan);
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    p {
-      color: var(--muted);
-      font-size: 0.92rem;
-      line-height: 1.6;
-      margin-bottom: 24px;
-    }
-    .link-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .app-link {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px 20px;
-      text-decoration: none;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      transition: all 0.25s ease;
-    }
-    .app-link:hover {
-      background: rgba(56, 189, 248, 0.12);
-      border-color: rgba(56, 189, 248, 0.4);
-      transform: translateY(-2px);
-    }
-    .app-link-content {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      text-align: left;
-    }
-    .app-link-icon {
-      font-size: 26px;
-    }
-    .app-link-title {
-      font-weight: 700;
-      font-size: 1rem;
-    }
-    .app-link-desc {
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-    .badge {
-      background: rgba(16, 185, 129, 0.2);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.4);
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-    footer {
-      text-align: center;
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin-top: 16px;
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/nav.js" defer></script>
 </head>
 <body>
-  <div class="container">
-    <div class="profile-card">
-      <div class="avatar-icon">🌊</div>
-      <h1>Andy McGuire</h1>
-      <div class="subtitle">Larkspur, California • Living Mindfully</div>
-      <p>Contemplative practice, mindful living, and hyper-local environmental monitoring.</p>
-      
-      <div class="link-list">
-        <a href="/flood/" class="app-link">
-          <div class="app-link-content">
-            <span class="app-link-icon">🌊</span>
-            <div>
-              <div class="app-link-title">Larkspur WET & FloodWatch</div>
-              <div class="app-link-desc">Real-time tide, storm surge & road passability monitor</div>
-            </div>
-          </div>
-          <span class="badge">Live PWA</span>
-        </a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-        <a href="https://headhearttogether.com" class="app-link" target="_blank" rel="noopener">
-          <div class="app-link-content">
-            <span class="app-link-icon">🪷</span>
-            <div>
-              <div class="app-link-title">Head and Heart Together</div>
-              <div class="app-link-desc">Contemplative studies, essays & Dhamma research</div>
-            </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="/">
+        Andy McGuire
+        <span class="site-logo-sub">Living Mindfully</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/meet-andy.html">Meet Andy</a></li>
+          <li><a href="/mentoring.html">Individual Mentoring</a></li>
+          <li><a href="/events.html">Events</a></li>
+          <li><a href="/recordings.html">Recordings</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Larkspur, California &bull; Online &amp; In-Person</span>
+          <h1>Grounded presence for everyday life.</h1>
+          <p class="lead">
+            One-on-one mentoring and guided practices for navigating stress, nervous-system reactivity, and life's daily transitions with steadiness and care.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/mentoring.html">Explore Individual Mentoring</a>
+            <a class="btn btn-secondary" href="/recordings.html">Listen to Recordings</a>
           </div>
-          <span style="font-size: 16px; color: var(--cyan);">↗</span>
-        </a>
+        </div>
+
+        <figure class="hero-quote-card">
+          <blockquote>
+            &ldquo;In nature, a deer runs from danger, shakes off the shock when safe, and returns to grazing. As humans, we often keep the threat alive in thought—thinking about the tiger when there is no tiger.&rdquo;
+          </blockquote>
+          <figcaption>— Andy McGuire, Living Mindfully</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Offerings &amp; Resources</h2>
+          <p>
+            A simple, practical space for personal mentoring, guided audio practices, and upcoming gatherings.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-tag">1-on-1 Guidance</span>
+            <h3>Individual Mentoring</h3>
+            <p>
+              Personalized conversations and practical mindfulness tools to help us notice when our stomach is tight or knotted up, soften habitual stress, and respond to daily life with clarity.
+            </p>
+            <a class="card-link" href="/mentoring.html">Learn about mentoring &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Audio Library</span>
+            <h3>Guided Recordings</h3>
+            <p>
+              Short, accessible guided meditations and reflections on breath awareness, somatic grounding, and working gently with difficulty.
+            </p>
+            <a class="card-link" href="/recordings.html">Browse recordings &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Calendar</span>
+            <h3>Events &amp; Gatherings</h3>
+            <p>
+              Upcoming workshops, community circles, and sessions as they are scheduled throughout the year.
+            </p>
+            <a class="card-link" href="/events.html">View calendar &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="card-grid">
+          <div class="card">
+            <span class="card-tag">Background</span>
+            <h3>Meet Andy</h3>
+            <p>
+              Based in Larkspur, California, Andy brings years of contemplative study, community council facilitation, and everyday mindfulness practice to his mentoring work.
+            </p>
+            <a class="card-link" href="/meet-andy.html">Read more about Andy &rarr;</a>
+          </div>
+
+          <div class="card">
+            <span class="card-tag">Spiritual Teachings</span>
+            <h3>Head and Heart Together</h3>
+            <p>
+              For dedicated Dhamma talks, sutta studies, and spiritual essays, visit Andy&rsquo;s separate contemplative teachings site.
+            </p>
+            <a class="card-link" href="https://headhearttogether.com" target="_blank" rel="noopener">Visit Head and Heart Together &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Andy McGuire &bull; Larkspur, CA</div>
+      <div class="footer-links">
+        <a href="/meet-andy.html">Meet Andy</a>
+        <a href="/mentoring.html">Mentoring</a>
+        <a href="/events.html">Events</a>
+        <a href="/recordings.html">Recordings</a>
+        <a href="https://headhearttogether.com" target="_blank" rel="noopener">Head &amp; Heart Together &#8599;</a>
+        <a class="footer-creative-link" href="/creative/">Creative &amp; Music</a>
       </div>
     </div>
-    <footer>
-      &copy; 2026 Andy McGuire. Larkspur, CA.
-    </footer>
-  </div>
+  </footer>
 </body>
 </html>
