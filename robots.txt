@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /flood/
+Disallow: /map-dev.html
+Disallow: /map-experiment.html
+Allow: /
