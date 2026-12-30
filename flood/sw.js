@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sparkys-wet-v80';
+const CACHE_NAME = 'sparkys-wet-v81';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
