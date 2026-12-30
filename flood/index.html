@@ -4590,7 +4590,7 @@
             floodMapInstance.invalidateSize();
           }, 600);
           const pt = (tideTimeline && tideTimeline.length > currentScrubIdx) ? tideTimeline[currentScrubIdx] : null;
-          if (pt) updateFloodMap(pt.streetTWL || pt.twl);
+          if (pt) updateFloodMap(pt.twl);
         }
       } else if (tabId === 'car') {
         renderRoadCrossSection();
@@ -4599,7 +4599,7 @@
 
     function applyHashTab() {
       const hash = window.location.hash.replace('#', '').toLowerCase();
-      if (hash === 'map' || hash === 'tide' || hash === 'car' || hash === 'data') {
+      if (hash === 'map' || hash === 'tide' || hash === 'creeks' || hash === 'car' || hash === 'data') {
         switchAppTab(hash);
       }
     }
@@ -5313,8 +5313,8 @@
       updateSvgCrossSection(streetLevel, cfg, isRising);
       updateScrubIndicator();
 
-      // Synchronize Marin County Flood & Elevation Map with Hydrograph Scrubber (reflecting runoff & basin retention)
-      updateFloodMap(effectiveTwl);
+      // Synchronize Marin County Flood & Elevation Map with regional Tide + Surge + Backwater (not Larkspur-only street ponding)
+      updateFloodMap(twl);
     }
     
     function updateSvgCrossSection(twl, cfg, isRising) {
@@ -7110,7 +7110,7 @@
       applyHashTab();
       window.addEventListener('hashchange', applyHashTab);
       if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('./sw.js?v=sparkys-wet-v84').catch(() => {});
+        navigator.serviceWorker.register('./sw.js?v=sparkys-wet-v85').catch(() => {});
       }
       applyVehicleAndCarView();
       initHydrographDragScrub();
